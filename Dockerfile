@@ -1,6 +1,6 @@
 # Compiles the TypeScript sources; the output is plain JS, so this stage runs on the
 # build platform only, even for multi-arch builds.
-FROM --platform=$BUILDPLATFORM node:26.13.1-slim AS build
+FROM --platform=$BUILDPLATFORM node:26.14.0-slim AS build
 
 WORKDIR /src
 COPY package.json package-lock.json ./
@@ -12,7 +12,7 @@ COPY src/ src/
 COPY types/ types/
 RUN npm run build
 
-FROM node:26.13.1-slim
+FROM node:26.14.0-slim
 
 ARG BUILD_DATE
 ARG APP_VERSION
