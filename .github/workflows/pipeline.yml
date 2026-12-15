@@ -127,7 +127,7 @@ jobs:
       - name: Start Keycloak server
         env:
           # renovate: datasource=github-releases depName=keycloak/keycloak
-          kcVersion: '26.8.2'
+          kcVersion: '26.8.3'
         run: npm run end2end:start-server > /tmp/keycloak-start.log 2>&1 &
 
       - name: Wait for Keycloak server
