@@ -79,7 +79,7 @@ jobs:
 
       - name: Build
         run: |
-          npm ci
+          npm ci --ignore-scripts
           npm run build
 
       - name: Publish npm package
