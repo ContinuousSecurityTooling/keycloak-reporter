@@ -1,4 +1,67 @@
 
+## [1.3.8](https://github.com/ContinuousSecurityTooling/keycloak-auditor/compare/v1.3.7...v1.3.8) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** Update dependency ramda to ^0.33.0 ([61c2105](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/61c210526beff65a8191c60a42ad86ac99446e82))
+
+
+
+### Dependency Updates
+
+* **deps:** Update dependency openid-client to v6.9.1 ([283144a](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/283144ae64538379d397474bea6f67a5d781d8ef))
+
+* **deps:** Update dependency tar-fs to v3.1.4 ([3c01a38](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/3c01a3891441455b04b16aa1bc55e5451d48445f))
+
+* **deps:** Update typescript-eslint monorepo to v8.74.0 ([a177216](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/a17721601ff095c5cae79e527a757c749640daf2))
+
+* **deps:** Update dependency @types/node to v26.6.7 ([1e9b902](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/1e9b902a21fd3d0a88e802aefa6820a2230b51da))
+
+* **deps:** Update dependency @types/node to v26.6.8 ([ea9a93d](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/ea9a93dba49dff3b7f7b85cd1ba161228c07fe48))
+
+* **deps:** Update dependency @types/node to v26.6.10 ([4386dff](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/4386dffcb77728b41c1ea50b45677f6c4613bfba))
+
+* **deps:** Update dependency @types/node to v26.6.11 ([3f093ba](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/3f093bacd6dda7c3c2f036214cfe6b711d05f4b4))
+
+* **deps:** Update dependency eslint-config-prettier to v10.1.9 ([a71307d](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/a71307dfd01e1c3645963390cd05c10e3f07a715))
+
+* **deps:** Update dependency eslint to v10.16.0 ([a62629e](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/a62629e543107cb5ca146a77a30495a4d7231690))
+
+* **deps:** Update node.js to v26.14.0 ([7629742](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/76297423fcd9ebea7bd4b469805cf4b3b96e5007))
+
+* **deps:** Update dependency globals to v17.15.0 ([39f31ed](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/39f31ed3d19eb727b6bd4819213c3c665f38f119))
+
+* **deps:** Update dependency @slack/webhook to v8.1.1 ([a33c9e8](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/a33c9e8e9f173214a61297b4fbb1c844c35eae00))
+
+* **deps:** Update typescript-eslint monorepo to v8.75.0 ([03f99a1](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/03f99a1a14d69ebf83968d9476d75c78f7b7eac5))
+
+* **deps:** Update dependency helm to v4.3.3 ([fbc37ce](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/fbc37cee75f3997cb52bdb1c76be425e5b8d8e31))
+
+* **deps:** Update dependency yargs to v18.2.1 ([711d2c0](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/711d2c0f6fcff47975e43e254baadeaa3a948ca8))
+
+* **deps:** Update dependency eslint-config-prettier to v10.2.0 ([734b186](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/734b18685bc7d0b801118c5e010e1b8403fb8806))
+
+* **deps:** Update node.js to v26.15.0 ([187b037](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/187b037d99882d5414cec90e8470714ac8b92f6e))
+
+* **deps:** Update dependency @types/node to v26.6.12 ([54cbcd3](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/54cbcd304e7f7327e3dd657daf3a12e4d8a98568))
+
+* **deps:** Update dependency @keycloak/keycloak-admin-client to v26.8.3 ([007377a](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/007377a20a292d93ea6f6ca26ff5317efe305be2))
+
+* **deps:** Update dependency keycloak/keycloak to v26.8.3 ([10967a5](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/10967a5aa142c0a8ac0a94f0e1f957468a99794e))
+
+* **deps:** Update dependency @slack/webhook to v8.1.2 ([dd2ab9f](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/dd2ab9fb4257a9b9aadc3f6866dfb3c857abf316))
+
+* **deps:** Update node.js to v26.15.1 ([e743eba](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/e743eba37caae29022f7b20cd5dec12eee920742))
+
+* **deps:** Update dependency eslint to v10.17.0 ([7caf1d9](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/7caf1d97344658f558c6c89b3c49398e39df344d))
+
+* **deps:** Update dependency java-jdk to v25 ([040c46f](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/040c46f66c67fd735d67802cec35673fc989b0b8))
+
+* **deps:** Update typescript-eslint monorepo to v8.76.0 ([398c875](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/398c8758ea336b4f03caeb151255f28a48bbc364))
+
+
+
+
 ## [1.3.7](https://github.com/ContinuousSecurityTooling/keycloak-auditor/compare/v1.3.6...v1.3.7) (2026-11-20)
 
 ### Bug Fixes
