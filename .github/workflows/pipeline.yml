@@ -195,13 +195,18 @@ jobs:
           echo "VERSION=$APP_VERSION" >> $GITHUB_ENV
           echo "APP_VERSION=$APP_VERSION" >> $GITHUB_ENV
           echo "BUILD_DATE=$BUILD_DATE" >> $GITHUB_ENV
+          TAGS="next $APP_VERSION ${APP_VERSION}_rc"
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            TAGS="latest $TAGS"
+          fi
+          echo "IMAGE_TAGS=$TAGS" >> $GITHUB_ENV
 
       - name: Build Container Image
         id: build-image
         uses: redhat-actions/buildah-build@v3
         with:
           image: continuoussecuritytooling/keycloak-reporting-cli
-          tags: 'latest next ${{env.APP_VERSION}} ${{env.APP_VERSION}}_rc'
+          tags: '${{ env.IMAGE_TAGS }}'
           containerfiles: |
             ./Dockerfile
           build-args: |
